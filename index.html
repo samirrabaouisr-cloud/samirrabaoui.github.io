@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samir Rabaoui | سمير ربعاوي - Digital Marketing Consultant</title>
+    <meta name="description" data-ar="سمير ربعاوي - مستشار إداري وتسويقي خبير في التخطيط الاستراتيجي والتسويق الرقمي بخبرة 8+ سنوات في قطر" data-en="Samir Rabaoui - Administrative & Marketing Consultant expert in strategic planning and digital marketing with 8+ years experience in Qatar" content="سمير ربعاوي - مستشار إداري وتسويقي خبير في التخطيط الاستراتيجي والتسويق الرقمي بخبرة 8+ سنوات في قطر">
+    <meta name="keywords" content="سمير ربعاوي, تسويق رقمي, تخطيط استراتيجي, مستشار تسويقي, قطر, digital marketing, strategic planning, Qatar">
+    <meta property="og:title" content="Samir Rabaoui | سمير ربعاوي">
+    <meta property="og:description" content="Administrative & Marketing Consultant | Strategic Planning Expert">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0a192f;
+            --secondary: #112240;
+            --accent: #64ffda;
+            --accent2: #233554;
+            --gold: #d4af37;
+            --light: #ccd6f6;
+            --white: #e6f1ff;
+            --gray: #8892b0;
+            --gradient-1: linear-gradient(135deg, #0a192f 0%, #112240 50%, #233554 100%);
+            --gradient-2: linear-gradient(135deg, #64ffda 0%, #4cd5c0 100%);
+            --gradient-3: linear-gradient(135deg, #d4af37 0%, #f0d060 100%);
+            --shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 20px 60px rgba(100, 255, 218, 0.15);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.8;
+            color: var(--light);
+            background: var(--primary);
+            overflow-x: hidden;
+        }
+
+        body[dir="ltr"] {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(100, 255, 218, 0.08) 0%, transparent 70%);
+            top: 50%;
+            right: 10%;
+            transform: translateY(-50%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translateY(-50%) scale(1); opacity: 0.5; }
+            50% { transform: translateY(-50%) scale(1.2); opacity: 0.8; }
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><line x1="0" y1="0" x2="100" y2="100" stroke="rgba(100,255,218,0.03)" stroke-width="0.5"/></svg>');
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 80px;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .hero-image {
+            text-align: center;
+            position: relative;
+        }
+
+        .profile-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-img {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent);
+            box-shadow: 0 0 40px rgba(100, 255, 218, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-placeholder {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            background: var(--gradient-2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            color: var(--primary);
+            border: 4px solid var(--accent);
+            box-shadow: 0 0 40px rgba(100, 255, 218, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-ring {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            right: -15px;
+            bottom: -15px;
+            border: 2px solid rgba(100, 255, 218, 0.3);
+            border-radius: 50%;
+            animation: rotate 20s linear infinite;
+        }
+
+        .profile-ring::before {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 20px var(--accent);
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-text {
+            color: var(--white);
+        }
+
+        .hero-text h1 {
+            font-size: 60px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, var(--white), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+
+        body[dir="ltr"] .hero-text h1 {
+            font-size: 52px;
+        }
+
+        .hero-text .title {
+            font-size: 22px;
+            color: var(--gray);
+            margin-bottom: 20px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .hero-text .subtitle {
+            font-size: 16px;
+            color: var(--accent);
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .stat-box {
+            background: rgba(100, 255, 218, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 25px 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            transition: all 0.3s;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(100, 255, 218, 0.1);
+        }
+
+        .stat-number {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--gray);
+            margin-top: 8px;
+        }
+
+        /* Language Switch */
+        .lang-switch {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            z-index: 1001;
+            display: flex;
+            gap: 10px;
+        }
+
+        body[dir="ltr"] .lang-switch {
+            right: auto;
+            left: 30px;
+        }
+
+        .lang-btn {
+            background: rgba(100, 255, 218, 0.1);
+            backdrop-filter: blur(10px);
+            color: var(--accent);
+            border: 2px solid rgba(100, 255, 218, 0.3);
+            padding: 12px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .lang-btn:hover {
+            background: var(--accent);
+            color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .download-btn {
+            background: var(--gradient-2);
+            color: var(--primary);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 700;
+            transition: all 0.3s;
+            font-family: inherit;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(100, 255, 218, 0.3);
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(10, 25, 47, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 25px;
+            border-radius: 25px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        nav a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-2);
+            transition: left 0.3s;
+            z-index: -1;
+        }
+
+        nav a:hover::before {
+            left: 0;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-header h2 {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-2);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--gray);
+            font-size: 18px;
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+
+        /* About Section */
+        #about {
+            background: var(--secondary);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 17px;
+            line-height: 2;
+            color: var(--gray);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+        }
+
+        .about-card {
+            background: rgba(100, 255, 218, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            box-shadow: var(--shadow);
+        }
+
+        .about-card h3 {
+            font-size: 24px;
+            margin-bottom: 25px;
+            color: var(--accent);
+        }
+
+        .contact-list {
+            list-style: none;
+        }
+
+        .contact-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: var(--light);
+        }
+
+        .contact-list li .icon {
+            width: 45px;
+            height: 45px;
+            background: rgba(100, 255, 218, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        body[dir="ltr"] .contact-list li .icon {
+            margin-left: 0;
+            margin-right: 15px;
+        }
+
+        /* Experience Section */
+        #experience {
+            background: var(--primary);
+        }
+
+        .experience-grid {
+            display: grid;
+            gap: 30px;
+        }
+
+        .experience-card {
+            background: var(--secondary);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(100, 255, 218, 0.05);
+        }
+
+        .experience-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient-2);
+        }
+
+        .experience-card:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(100, 255, 218, 0.2);
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .exp-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .exp-date {
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--accent);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        .exp-company {
+            color: var(--accent);
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .exp-desc {
+            color: var(--gray);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .exp-achievements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .achievement-badge {
+            background: rgba(100, 255, 218, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            transition: all 0.3s;
+        }
+
+        .achievement-badge:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .achievement-badge .number {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .achievement-badge .label {
+            font-size: 13px;
+            color: var(--gray);
+            margin-top: 5px;
+        }
+
+        /* Portfolio Section */
+        #portfolio {
+            background: var(--secondary);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-card {
+            background: var(--primary);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s;
+            border: 1px solid rgba(100, 255, 218, 0.05);
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(100, 255, 218, 0.2);
+        }
+
+        .portfolio-image {
+            height: 250px;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+            color: var(--accent);
+            position: relative;
+            overflow: hidden;
+            border-bottom: 2px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .portfolio-image::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(100, 255, 218, 0.1), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .portfolio-card:hover .portfolio-image::before {
+            transform: translateX(100%);
+        }
+
+        .portfolio-content {
+            padding: 30px;
+        }
+
+        .portfolio-content h3 {
+            font-size: 22px;
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+        .portfolio-content p {
+            color: var(--gray);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        /* Skills Section */
+        #skills {
+            background: var(--primary);
+        }
+
+        #skills .section-header h2 {
+            color: var(--white);
+        }
+
+        #skills .section-header h2::after {
+            background: var(--gradient-3);
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .skill-group h3 {
+            font-size: 24px;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--accent);
+        }
+
+        .skill-item {
+            margin-bottom: 25px;
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            color: var(--light);
+        }
+
+        .skill-bar {
+            height: 10px;
+            background: rgba(100, 255, 218, 0.1);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .skill-fill {
+            height: 100%;
+            background: var(--gradient-2);
+            border-radius: 5px;
+            transition: width 1.5s ease-in-out;
+            position: relative;
+        }
+
+        .skill-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        /* Education Section */
+        #education {
+            background: var(--secondary);
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .education-card {
+            background: rgba(100, 255, 218, 0.05);
+            padding: 35px;
+            border-radius: 20px;
+            border: 2px solid rgba(100, 255, 218, 0.1);
+            transition: all 0.3s;
+        }
+
+        .education-card:hover {
+            border-color: rgba(100, 255, 218, 0.3);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .education-card h3 {
+            color: var(--white);
+            font-size: 20px;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .education-card .location {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .education-card .year {
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--accent);
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            border: 1px solid rgba(100, 255, 218, 0.2);
+        }
+
+        /* Certifications Section */
+        #certifications {
+            background: var(--primary);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: var(--secondary);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s;
+            border: 1px solid rgba(100, 255, 218, 0.05);
+        }
+
+        body[dir="ltr"] .cert-card {
+            border-left: 4px solid var(--gold);
+            border-right: none;
+        }
+
+        .cert-card {
+            border-right: 4px solid var(--gold);
+        }
+
+        .cert-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent);
+        }
+
+        .cert-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(100, 255, 218, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .cert-card h4 {
+            font-size: 16px;
+            color: var(--light);
+            line-height: 1.4;
+        }
+
+        /* Contact Section */
+        #contact {
+            background: var(--secondary);
+        }
+
+        #contact .section-header h2 {
+            color: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: rgba(100, 255, 218, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid rgba(100, 255, 218, 0.1);
+            transition: all 0.3s;
+        }
+
+        .contact-card:hover {
+            background: rgba(100, 255, 218, 0.08);
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .contact-card .icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .contact-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--accent);
+        }
+
+        .contact-card p {
+            font-size: 18px;
+            color: var(--light);
+        }
+
+        /* Footer */
+        footer {
+            background: #050d1a;
+            color: var(--gray);
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        footer .social-links {
+            margin-bottom: 20px;
+        }
+
+        footer .social-links a {
+            color: var(--gray);
+            font-size: 24px;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        footer .social-links a:hover {
+            color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .exp-header {
+                flex-direction: column;
+            }
+
+            .profile-img, .profile-placeholder {
+                width: 220px;
+                height: 220px;
+                font-size: 48px;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="lang-switch">
+        <a href="cv 2025 arabic.pdf" download class="download-btn" data-ar="📥 تحميل السيرة الذاتية" data-en="📥 Download CV">
+            <i class="fas fa-download"></i>
+            <span data-ar="تحميل السيرة" data-en="Download CV">تحميل السيرة</span>
+        </a>
+        <button class="lang-btn" onclick="toggleLanguage()">English</button>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <div class="profile-wrapper">
+                        <div class="profile-ring"></div>
+                        <img src="صورتي الشخصية.png" alt="Samir Rabaoui" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="profile-placeholder" style="display: none;">SR</div>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <h1 data-ar="سمير محمد ربعاوي" data-en="Samir Mohamed Rabaoui">سمير محمد ربعاوي</h1>
+                    <p class="title" data-ar="مستشار إداري وتسويقي | خبير في التخطيط الاستراتيجي" data-en="Administrative & Marketing Consultant | Strategic Planning Expert">مستشار إداري وتسويقي | خبير في التخطيط الاستراتيجي</p>
+                    <p class="subtitle" data-ar="نحو تميز رقمي مستدام" data-en="Towards Sustainable Digital Excellence">نحو تميز رقمي مستدام</p>
+                    <div class="hero-stats">
+                        <div class="stat-box">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label" data-ar="سنوات الخبرة" data-en="Years Experience">سنوات الخبرة</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label" data-ar="مشروع ناجح" data-en="Successful Projects">مشروع ناجح</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">30%</div>
+                            <div class="stat-label" data-ar="متوسط النمو" data-en="Avg. Growth">متوسط النمو</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <nav>
+        <div class="container">
+            <a href="#about" data-ar="نبذة عني" data-en="About">نبذة عني</a>
+            <a href="#experience" data-ar="الخبرات" data-en="Experience">الخبرات</a>
+            <a href="#portfolio" data-ar="نماذج الأعمال" data-en="Portfolio">نماذج الأعمال</a>
+            <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+            <a href="#testimonials" data-ar="آراء العملاء" data-en="Testimonials">آراء العملاء</a>
+            <a href="#skills" data-ar="المهارات" data-en="Skills">المهارات</a>
+            <a href="#education" data-ar="التعليم" data-en="Education">التعليم</a>
+            <a href="#certifications" data-ar="الشهادات" data-en="Certifications">الشهادات</a>
+            <a href="#contact" data-ar="اتصل بي" data-en="Contact">اتصل بي</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="نبذة عني" data-en="About Me">نبذة عني</h2>
+                <p data-ar="محترف في التسويق الرقمي مع سجل حافل بالنجاحات" data-en="Digital marketing professional with a proven track record of success">محترف في التسويق الرقمي مع سجل حافل بالنجاحات</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text fade-in">
+                    <p data-ar="محترف في مجال التسويق الرقمي، أمتلك خبرة واسعة في تطوير وتنفيذ استراتيجيات التسويق الإلكتروني التي تحقق نتائج ملموسة. من خلال خبرتي العملية، بنيت سجلًا ناجحًا في إدارة الحملات الرقمية المتكاملة وتعزيز الوعي بالعلامة التجارية عبر مختلف القنوات الرقمية." data-en="A digital marketing professional with extensive experience in developing and executing e-marketing strategies that deliver tangible results. Through my practical experience, I have built a successful track record in managing integrated digital campaigns and enhancing brand awareness across various digital channels.">محترف في مجال التسويق الرقمي، أمتلك خبرة واسعة في تطوير وتنفيذ استراتيجيات التسويق الإلكتروني التي تحقق نتائج ملموسة. من خلال خبرتي العملية، بنيت سجلًا ناجحًا في إدارة الحملات الرقمية المتكاملة وتعزيز الوعي بالعلامة التجارية عبر مختلف القنوات الرقمية.</p>
+                    <p data-ar="أتميز بقدرتي على تحليل البيانات بدقة واستخلاص رؤى قيّمة تسهم في تحسين الأداء وزيادة معدلات التحويل. أسعى دائمًا إلى مواكبة التطورات والابتكار في عالم التسويق الرقمي سريع التغير، وبفضل روحي القيادية والإبداعية، أهدف إلى تعظيم كل فرصة تسويقية وتحقيق أهداف الأعمال بفعالية." data-en="I excel at analyzing data accurately and extracting valuable insights that contribute to performance improvement. I always strive to keep up with developments and innovations in the rapidly changing digital marketing world, and with my leadership and creative spirit, I aim to maximize every marketing opportunity.">أتميز بقدرتي على تحليل البيانات بدقة واستخلاص رؤى قيّمة تسهم في تحسين الأداء وزيادة معدلات التحويل. أسعى دائمًا إلى مواكبة التطورات والابتكار في عالم التسويق الرقمي سريع التغير، وبفضل روحي القيادية والإبداعية، أهدف إلى تعظيم كل فرصة تسويقية وتحقيق أهداف الأعمال بفعالية.</p>
+                </div>
+                <div class="about-card fade-in">
+                    <h3 data-ar="معلومات الاتصال" data-en="Contact Information">معلومات الاتصال</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <div class="icon">📍</div>
+                            <div>
+                                <strong data-ar="العنوان" data-en="Address">العنوان</strong><br>
+                                <span data-ar="عين خالد، قطر" data-en="Ain Khalid, Qatar">عين خالد، قطر</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon">📞</div>
+                            <div>
+                                <strong data-ar="الهاتف" data-en="Phone">الهاتف</strong><br>
+                                <span dir="ltr">+974 7047 3324</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon">📧</div>
+                            <div>
+                                <strong data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</strong><br>
+                                <span>samirrabaoui.sr@gmail.com</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="الخبرات العملية" data-en="Work Experience">الخبرات العملية</h2>
+                <p data-ar="مسيرة مهنية حافلة بالنجاحات والإنجازات" data-en="A career journey filled with achievements and successes">مسيرة مهنية حافلة بالنجاحات والإنجازات</p>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مستشار إداري وتسويقي وتخطيط استراتيجي" data-en="Administrative, Marketing & Strategic Planning Consultant">مستشار إداري وتسويقي وتخطيط استراتيجي</div>
+                            <div class="exp-company" data-ar="🏢 شركة عقاركو العقارية - لوسيل، قطر" data-en="🏢 Aqarakoo Real Estate - Lusail, Qatar">🏢 شركة عقاركو العقارية - لوسيل، قطر</div>
+                        </div>
+                        <div class="exp-date" data-ar="2022 – 2023" data-en="2022 – 2023">2022 – 2023</div>
+                    </div>
+                    <p class="exp-desc" data-ar="تقديم الاستشارات الإدارية والتسويقية والتخطيط الاستراتيجي لتحسين أداء الشركة وتعزيز مكانتها السوقية من خلال حلول مبتكرة وفعّالة." data-en="Providing administrative, marketing, and strategic planning consultations to improve company performance and enhance market position through innovative and effective solutions.">تقديم الاستشارات الإدارية والتسويقية والتخطيط الاستراتيجي لتحسين أداء الشركة وتعزيز مكانتها السوقية من خلال حلول مبتكرة وفعّالة.</p>
+                    <div class="exp-achievements">
+                        <div class="achievement-badge">
+                            <div class="number">+20%</div>
+                            <div class="label" data-ar="الحصة السوقية" data-en="Market Share">الحصة السوقية</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="number">+25%</div>
+                            <div class="label" data-ar="نمو المبيعات" data-en="Sales Growth">نمو المبيعات</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مسؤول الموارد البشرية والتسويق الرقمي" data-en="HR & Digital Marketing Officer">مسؤول الموارد البشرية والتسويق الرقمي</div>
+                            <div class="exp-company" data-ar="🏢 شركة UTC للتجارة والمقاولات - الدوحة، قطر" data-en="🏢 UTC Trading & Contracting - Doha, Qatar">🏢 شركة UTC للتجارة والمقاولات - الدوحة، قطر</div>
+                        </div>
+                        <div class="exp-date" data-ar="2020 – 2022" data-en="2020 – 2022">2020 – 2022</div>
+                    </div>
+                    <p class="exp-desc" data-ar="إدارة سياسات وإجراءات الموارد البشرية إلى جانب تطوير وتنفيذ استراتيجيات التسويق الرقمي، مع تحقيق توازن فعّال بين احتياجات الموظفين وأهداف الشركة." data-en="Managing HR policies and procedures alongside developing and executing digital marketing strategies, achieving effective balance between employee needs and company goals.">إدارة سياسات وإجراءات الموارد البشرية إلى جانب تطوير وتنفيذ استراتيجيات التسويق الرقمي، مع تحقيق توازن فعّال بين احتياجات الموظفين وأهداف الشركة.</p>
+                    <div class="exp-achievements">
+                        <div class="achievement-badge">
+                            <div class="number">+20%</div>
+                            <div class="label" data-ar="الاحتفاظ بالموظفين" data-en="Employee Retention">الاحتفاظ بالموظفين</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="number">+30%</div>
+                            <div class="label" data-ar="المبيعات الرقمية" data-en="Digital Sales">المبيعات الرقمية</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مسؤول تسويق رقمي" data-en="Digital Marketing Officer">مسؤول تسويق رقمي</div>
+                            <div class="exp-company" data-ar="🏢 شركة سيدنايا للتجارة والمقاولات - الدوحة، قطر" data-en="🏢 Sednaya Trading & Contracting - Doha, Qatar">🏢 شركة سيدنايا للتجارة والمقاولات - الدوحة، قطر</div>
+                        </div>
+                        <div class="exp-date" data-ar="2018 – 2020" data-en="2018 – 2020">2018 – 2020</div>
+                    </div>
+                    <p class="exp-desc" data-ar="تطوير وتنفيذ استراتيجيات التسويق الرقمي لتعزيز التواجد الإلكتروني وزيادة تفاعل العملاء المحتملين، مما ساهم في توسيع قاعدة العملاء وتعزيز مكانة الشركة." data-en="Developing and executing digital marketing strategies to enhance online presence and increase potential customer engagement, contributing to expanding the customer base.">تطوير وتنفيذ استراتيجيات التسويق الرقمي لتعزيز التواجد الإلكتروني وزيادة تفاعل العملاء المحتملين، مما ساهم في توسيع قاعدة العملاء وتعزيز مكانة الشركة.</p>
+                    <div class="exp-achievements">
+                        <div class="achievement-badge">
+                            <div class="number">+40%</div>
+                            <div class="label" data-ar="المتابعون" data-en="Followers">المتابعون</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="number">+25%</div>
+                            <div class="label" data-ar="معدل التحويل" data-en="Conversion Rate">معدل التحويل</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مدير إداري ومسؤول تسويق رقمي" data-en="Administrative Manager & Digital Marketing Officer">مدير إداري ومسؤول تسويق رقمي</div>
+                            <div class="exp-company" data-ar="🏢 شركة بلو ووتر لإنشاء وصيانة المسابح - الدوحة، قطر" data-en="🏢 Blue Water Pools - Doha, Qatar">🏢 شركة بلو ووتر لإنشاء وصيانة المسابح - الدوحة، قطر</div>
+                        </div>
+                        <div class="exp-date" data-ar="2017 – 2018" data-en="2017 – 2018">2017 – 2018</div>
+                    </div>
+                    <p class="exp-desc" data-ar="تولّيت دورًا متعدد المهام شمل إدارة وتنظيم العمليات اليومية للشركة وتطوير استراتيجيات التسويق الرقمي لزيادة الحضور الإلكتروني وحجم المبيعات." data-en="Held a multi-task role including managing daily company operations and developing digital marketing strategies to increase online presence and sales volume.">تولّيت دورًا متعدد المهام شمل إدارة وتنظيم العمليات اليومية للشركة وتطوير استراتيجيات التسويق الرقمي لزيادة الحضور الإلكتروني وحجم المبيعات.</p>
+                    <div class="exp-achievements">
+                        <div class="achievement-badge">
+                            <div class="number">+30%</div>
+                            <div class="label" data-ar="التحويل الرقمي" data-en="Digital Conversion">التحويل الرقمي</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="number">+50%</div>
+                            <div class="label" data-ar="المتابعون" data-en="Followers">المتابعون</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="نماذج الأعمال" data-en="Portfolio">نماذج الأعمال</h2>
+                <p data-ar="مشاريع حقيقية تثبت كفاءتي وتحقيق نتائج ملموسة" data-en="Real projects demonstrating my efficiency and tangible results">مشاريع حقيقية تثبت كفاءتي وتحقيق نتائج ملموسة</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📈</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="حملة تسويقية شاملة - عقاركو" data-en="Comprehensive Marketing Campaign - Aqarakoo">حملة تسويقية شاملة - عقاركو</h3>
+                        <p data-ar="تطوير وتنفيذ استراتيجية تسويقية متكاملة أدت إلى زيادة الحصة السوقية بنسبة 20% وتحقيق نمو في المبيعات بنسبة 25% خلال عام واحد." data-en="Developed and executed an integrated marketing strategy that increased market share by 20% and achieved 25% sales growth within one year.">تطوير وتنفيذ استراتيجية تسويقية متكاملة أدت إلى زيادة الحصة السوقية بنسبة 20% وتحقيق نمو في المبيعات بنسبة 25% خلال عام واحد.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag" data-ar="التخطيط الاستراتيجي" data-en="Strategic Planning">التخطيط الاستراتيجي</span>
+                            <span class="tag" data-ar="التسويق الرقمي" data-en="Digital Marketing">التسويق الرقمي</span>
+                            <span class="tag" data-ar="تحليل البيانات" data-en="Data Analysis">تحليل البيانات</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">🎯</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="تحسين تجربة العملاء - UTC" data-en="Customer Experience Enhancement - UTC">تحسين تجربة العملاء - UTC</h3>
+                        <p data-ar="إعادة تصميم رحلة العميل الرقمية مما أدى إلى تحسين معدل التحويل بنسبة 25% وزيادة المبيعات الرقمية بنسبة 30%." data-en="Redesigned the digital customer journey resulting in 25% conversion rate improvement and 30% increase in digital sales.">إعادة تصميم رحلة العميل الرقمية مما أدى إلى تحسين معدل التحويل بنسبة 25% وزيادة المبيعات الرقمية بنسبة 30%.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag" data-ar="تجربة المستخدم" data-en="UX Optimization">تجربة المستخدم</span>
+                            <span class="tag" data-ar="التحويل" data-en="Conversion">التحويل</span>
+                            <span class="tag">CRM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📱</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="إدارة التواجد الرقمي - سيدنايا" data-en="Digital Presence Management - Sednaya">إدارة التواجد الرقمي - سيدنايا</h3>
+                        <p data-ar="بناء وتطوير التواجد الرقمي للشركة عبر منصات التواصل الاجتماعي، مما أدى إلى زيادة المتابعين بنسبة 40% وزيادة الوعي بالعلامة التجارية." data-en="Built and developed company's digital presence across social media platforms, increasing followers by 40% and enhancing brand awareness.">بناء وتطوير التواجد الرقمي للشركة عبر منصات التواصل الاجتماعي، مما أدى إلى زيادة المتابعين بنسبة 40% وزيادة الوعي بالعلامة التجارية.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag" data-ar="وسائل التواصل" data-en="Social Media">وسائل التواصل</span>
+                            <span class="tag" data-ar="إدارة المحتوى" data-en="Content Management">إدارة المحتوى</span>
+                            <span class="tag" data-ar="العلامة التجارية" data-en="Branding">العلامة التجارية</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">💼</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="تطوير الموارد البشرية - UTC" data-en="HR Development - UTC">تطوير الموارد البشرية - UTC</h3>
+                        <p data-ar="تطوير وتنفيذ برامج تدريبية وسياسات موارد بشرية حديثة أدت إلى تحسين معدل الاحتفاظ بالموظفين بنسبة 20% وزيادة رضا الموظفين." data-en="Developed and implemented modern HR policies and training programs that improved employee retention by 20% and increased employee satisfaction.">تطوير وتنفيذ برامج تدريبية وسياسات موارد بشرية حديثة أدت إلى تحسين معدل الاحتفاظ بالموظفين بنسبة 20% وزيادة رضا الموظفين.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag" data-ar="الموارد البشرية" data-en="HR Management">الموارد البشرية</span>
+                            <span class="tag" data-ar="التدريب" data-en="Training">التدريب</span>
+                            <span class="tag" data-ar="التطوير" data-en="Development">التطوير</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">🏊</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="نمو المبيعات - بلو ووتر" data-en="Sales Growth - Blue Water">نمو المبيعات - بلو ووتر</h3>
+                        <p data-ar="إطلاق حملات إعلانية مستهدفة عبر محركات البحث ومنصات التواصل أدت إلى زيادة معدل التحويل الرقمي بنسبة 30% والمتابعين بنسبة 50%." data-en="Launched targeted advertising campaigns across search engines and social platforms, increasing digital conversion rate by 30% and followers by 50%.">إطلاق حملات إعلانية مستهدفة عبر محركات البحث ومنصات التواصل أدت إلى زيادة معدل التحويل الرقمي بنسبة 30% والمتابعين بنسبة 50%.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag" data-ar="الإعلانات" data-en="Advertising">الإعلانات</span>
+                            <span class="tag">SEO</span>
+                            <span class="tag">Google Ads</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📊</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="تحليل البيانات والذكاء التسويقي" data-en="Data Analytics & Marketing Intelligence">تحليل البيانات والذكاء التسويقي</h3>
+                        <p data-ar="تطوير لوحات قياس وتقارير تحليلية متقدمة ساعدت في اتخاذ قرارات تسويقية مبنية على البيانات، مما حسّن كفاءة الحملات بنسبة 35%." data-en="Developed advanced dashboards and analytical reports enabling data-driven marketing decisions, improving campaign efficiency by 35%.">تطوير لوحات قياس وتقارير تحليلية متقدمة ساعدت في اتخاذ قرارات تسويقية مبنية على البيانات، مما حسّن كفاءة الحملات بنسبة 35%.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Google Analytics</span>
+                            <span class="tag" data-ar="التقارير" data-en="Reporting">التقارير</span>
+                            <span class="tag" data-ar="الذكاء التسويقي" data-en="Marketing Intelligence">الذكاء التسويقي</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="الخدمات المقدمة" data-en="Services Offered">الخدمات المقدمة</h2>
+                <p data-ar="حلول تسويقية متكاملة تلبي احتياجات عملك" data-en="Comprehensive marketing solutions tailored to your business needs">حلول تسويقية متكاملة تلبي احتياجات عملك</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📊</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="التخطيط الاستراتيجي" data-en="Strategic Planning">التخطيط الاستراتيجي</h3>
+                        <p data-ar="تطوير خطط استراتيجية شاملة تتماشى مع أهداف عملك وتضمن نموًا مستدامًا في السوق الرقمي." data-en="Developing comprehensive strategic plans aligned with your business goals ensuring sustainable growth in the digital market.">تطوير خطط استراتيجية شاملة تتماشى مع أهداف عملك وتضمن نموًا مستدامًا في السوق الرقمي.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">🎯</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="إدارة الحملات الرقمية" data-en="Digital Campaign Management">إدارة الحملات الرقمية</h3>
+                        <p data-ar="تصميم وإدارة حملات إعلانية متكاملة عبر منصات التواصل ومحركات البحث لتحقيق أقصى عائد على الاستثمار." data-en="Designing and managing integrated advertising campaigns across social platforms and search engines to maximize ROI.">تصميم وإدارة حملات إعلانية متكاملة عبر منصات التواصل ومحركات البحث لتحقيق أقصى عائد على الاستثمار.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📈</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="تحليل البيانات والذكاء التسويقي" data-en="Data Analytics & Marketing Intelligence">تحليل البيانات والذكاء التسويقي</h3>
+                        <p data-ar="تحويل البيانات إلى رؤى قابلة للتنفيذ لاتخاذ قرارات تسويقية مبنية على الأدلة والنتائج." data-en="Transforming data into actionable insights for evidence-based marketing decisions and results.">تحويل البيانات إلى رؤى قابلة للتنفيذ لاتخاذ قرارات تسويقية مبنية على الأدلة والنتائج.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">💼</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="استشارات الموارد البشرية" data-en="HR Consulting">استشارات الموارد البشرية</h3>
+                        <p data-ar="تطوير سياسات وإجراءات الموارد البشرية وبناء بيئة عمل محفزة تضمن الاحتفاظ بالمواهب." data-en="Developing HR policies and procedures while building a motivating work environment that ensures talent retention.">تطوير سياسات وإجراءات الموارد البشرية وبناء بيئة عمل محفزة تضمن الاحتفاظ بالمواهب.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">🌐</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="إدارة العلامة التجارية" data-en="Brand Management">إدارة العلامة التجارية</h3>
+                        <p data-ar="بناء وتطوير الهوية الرقمية لعلامتك التجارية وزيادة الوعي بها عبر القنوات الرقمية المختلفة." data-en="Building and developing your brand's digital identity and increasing awareness across various digital channels.">بناء وتطوير الهوية الرقمية لعلامتك التجارية وزيادة الوعي بها عبر القنوات الرقمية المختلفة.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-card fade-in">
+                    <div class="portfolio-image">📧</div>
+                    <div class="portfolio-content">
+                        <h3 data-ar="التسويق عبر البريد الإلكتروني" data-en="Email Marketing">التسويق عبر البريد الإلكتروني</h3>
+                        <p data-ar="تصميم وإدارة حملات بريد إلكتروني مخصصة تزيد من معدلات التحويل وتبني علاقات قوية مع العملاء." data-en="Designing and managing targeted email campaigns that increase conversion rates and build strong customer relationships.">تصميم وإدارة حملات بريد إلكتروني مخصصة تزيد من معدلات التحويل وتبني علاقات قوية مع العملاء.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="آراء العملاء" data-en="Client Testimonials">آراء العملاء</h2>
+                <p data-ar="ماذا يقول عملائي عن جودة العمل والنتائج" data-en="What my clients say about work quality and results">ماذا يقول عملائي عن جودة العمل والنتائج</p>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مدير عقاركو العقارية" data-en="CEO, Aqarakoo Real Estate">مدير عقاركو العقارية</div>
+                            <div class="exp-company" data-ar="🏢 شركة عقاركو العقارية" data-en="🏢 Aqarakoo Real Estate">🏢 شركة عقاركو العقارية</div>
+                        </div>
+                        <div style="color: var(--gold); font-size: 20px;">★★★★★</div>
+                    </div>
+                    <p class="exp-desc" data-ar="ساهمت الاستشارات التسويقية لسمير في نمو مبيعاتنا بنسبة 25% خلال عام واحد. تخطيطه الاستراتيجي دقيق وتنفيذه احترافي بامتياز." data-en="Samir's marketing consultations contributed to a 25% sales growth within one year. His strategic planning is precise and execution is highly professional.">ساهمت الاستشارات التسويقية لسمير في نمو مبيعاتنا بنسبة 25% خلال عام واحد. تخطيطه الاستراتيجي دقيق وتنفيذه احترافي بامتياز.</p>
+                </div>
+
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مدير UTC للتجارة والمقاولات" data-en="Manager, UTC Trading & Contracting">مدير UTC للتجارة والمقاولات</div>
+                            <div class="exp-company" data-ar="🏢 شركة UTC" data-en="🏢 UTC Company">🏢 شركة UTC</div>
+                        </div>
+                        <div style="color: var(--gold); font-size: 20px;">★★★★★</div>
+                    </div>
+                    <p class="exp-desc" data-ar="بفضل استراتيجيات سمير الرقمية، تحسنت تجربة عملائنا بشكل ملحوظ وارتفعت المبيعات الرقمية بنسبة 30%. أنصح به بشدة." data-en="Thanks to Samir's digital strategies, our customer experience improved significantly and digital sales increased by 30%. Highly recommended.">بفضل استراتيجيات سمير الرقمية، تحسنت تجربة عملائنا بشكل ملحوظ وارتفعت المبيعات الرقمية بنسبة 30%. أنصح به بشدة.</p>
+                </div>
+
+                <div class="experience-card fade-in">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" data-ar="مدير بلو ووتر للمسابح" data-en="Manager, Blue Water Pools">مدير بلو ووتر للمسابح</div>
+                            <div class="exp-company" data-ar="🏢 شركة بلو ووتر" data-en="🏢 Blue Water Pools">🏢 شركة بلو ووتر</div>
+                        </div>
+                        <div style="color: var(--gold); font-size: 20px;">★★★★★</div>
+                    </div>
+                    <p class="exp-desc" data-ar="زادت متابعينا بنسبة 50% وحسّن معدل التحويل الرقمي بنسبة 30% بفضل الحملات الإبداعية التي أدارها سمير باقتدار." data-en="Our followers increased by 50% and digital conversion rate improved by 30% thanks to the creative campaigns Samir managed with expertise.">زادت متابعينا بنسبة 50% وحسّن معدل التحويل الرقمي بنسبة 30% بفضل الحملات الإبداعية التي أدارها سمير باقتدار.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="المهارات والقدرات" data-en="Skills & Abilities">المهارات والقدرات</h2>
+                <p data-ar="مزيج من المهارات التقنية والإدارية والقيادية" data-en="A blend of technical, managerial, and leadership skills">مزيج من المهارات التقنية والإدارية والقيادية</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-group fade-in">
+                    <h3 data-ar="المهارات التقنية" data-en="Technical Skills">المهارات التقنية</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="تحليل البيانات" data-en="Data Analysis">تحليل البيانات</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>Google Analytics</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CRM Systems</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>SEO / SEM</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-group fade-in">
+                    <h3 data-ar="المهارات اللغوية" data-en="Language Skills">المهارات اللغوية</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="العربية" data-en="Arabic">العربية</span>
+                            <span data-ar="إجادة تامة" data-en="Native">إجادة تامة</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 100%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="الإنجليزية" data-en="English">الإنجليزية</span>
+                            <span data-ar="مستوى مهني" data-en="Professional">مستوى مهني</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-group fade-in">
+                    <h3 data-ar="المهارات القيادية" data-en="Leadership Skills">المهارات القيادية</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="التخطيط الاستراتيجي" data-en="Strategic Planning">التخطيط الاستراتيجي</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="إدارة الفرق" data-en="Team Management">إدارة الفرق</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span data-ar="التواصل الفعال" data-en="Effective Communication">التواصل الفعال</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="المؤهلات العلمية" data-en="Education">المؤهلات العلمية</h2>
+                <p data-ar="تعليم أكاديمي متنوع في الإدارة والتكنولوجيا والقانون" data-en="Diverse academic education in management, technology, and law">تعليم أكاديمي متنوع في الإدارة والتكنولوجيا والقانون</p>
+            </div>
+            <div class="education-grid">
+                <div class="education-card fade-in">
+                    <h3 data-ar="قاضٍ في تسوية النزاعات" data-en="Judge in Dispute Resolution">قاضٍ في تسوية النزاعات</h3>
+                    <div class="location" data-ar="المحكمة الدولية لتسوية النزاعات - لندن، المملكة المتحدة" data-en="International Court for Dispute Resolution - London, UK">المحكمة الدولية لتسوية النزاعات - لندن، المملكة المتحدة</div>
+                    <div class="year">2021 – 2022</div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <h3 data-ar="مستشار تحكيم في النزاعات الدولية" data-en="International Dispute Arbitration Consultant">مستشار تحكيم في النزاعات الدولية</h3>
+                    <div class="location" data-ar="هيئة التحكيم الدولية - مصر" data-en="International Arbitration Authority - Egypt">هيئة التحكيم الدولية - مصر</div>
+                    <div class="year">2020 – 2021</div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <h3 data-ar="إدارة الأعمال (التخطيط الاستراتيجي)" data-en="Business Administration (Strategic Planning)">إدارة الأعمال (التخطيط الاستراتيجي)</h3>
+                    <div class="location">IMCT - مصر</div>
+                    <div class="year">2020</div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <h3 data-ar="تقني سامٍ في إعلامية الاتصالات" data-en="Senior Technician in Communication Informatics">تقني سامٍ في إعلامية الاتصالات</h3>
+                    <div class="location" data-ar="المركز القطاعي لتكنولوجيا الاتصالات - تونس" data-en="Sectoral Center for Communication Technology - Tunisia">المركز القطاعي لتكنولوجيا الاتصالات - تونس</div>
+                    <div class="year">2014 – 2016</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="الشهادات والدورات التدريبية" data-en="Certifications & Training">الشهادات والدورات التدريبية</h2>
+                <p data-ar="أكثر من 14 شهادة تدريبية في التسويق الرقمي والتحليل" data-en="Over 14 training certificates in digital marketing and analytics">أكثر من 14 شهادة تدريبية في التسويق الرقمي والتحليل</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🏆</div>
+                    <h4 data-ar="شهادة التسويق الرقمي المتقدم" data-en="Advanced Digital Marketing Certificate">شهادة التسويق الرقمي المتقدم</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">📱</div>
+                    <h4 data-ar="إدارة العلامات التجارية عبر وسائل التواصل" data-en="Brand Management via Social Media">إدارة العلامات التجارية عبر وسائل التواصل</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">📊</div>
+                    <h4 data-ar="تحليل البيانات في التسويق الرقمي" data-en="Data Analysis in Digital Marketing">تحليل البيانات في التسويق الرقمي</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🔍</div>
+                    <h4 data-ar="تحسين محركات البحث (SEO)" data-en="Search Engine Optimization (SEO)">تحسين محركات البحث (SEO)</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🎯</div>
+                    <h4 data-ar="الإعلانات الإلكترونية وإدارة الحملات" data-en="Online Advertising & Campaign Management">الإعلانات الإلكترونية وإدارة الحملات</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">✍️</div>
+                    <h4 data-ar="التسويق بالمحتوى وإدارة المحتوى" data-en="Content Marketing & Management">التسويق بالمحتوى وإدارة المحتوى</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">📧</div>
+                    <h4 data-ar="التسويق عبر البريد الإلكتروني" data-en="Email Marketing">التسويق عبر البريد الإلكتروني</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🎬</div>
+                    <h4 data-ar="التسويق بالفيديو عبر الإنترنت" data-en="Online Video Marketing">التسويق بالفيديو عبر الإنترنت</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🛒</div>
+                    <h4 data-ar="التسويق للتجارة الإلكترونية" data-en="E-commerce Marketing">التسويق للتجارة الإلكترونية</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">💼</div>
+                    <h4 data-ar="إدارة علاقات العملاء الرقمية" data-en="Digital Customer Relationship Management">إدارة علاقات العملاء الرقمية</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🌐</div>
+                    <h4 data-ar="التسويق الرقمي للأسواق الدولية" data-en="Digital Marketing for International Markets">التسويق الرقمي للأسواق الدولية</h4>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">📈</div>
+                    <h4 data-ar="تحليلات البيانات الضخمة في التسويق" data-en="Big Data Analytics in Marketing">تحليلات البيانات الضخمة في التسويق</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 data-ar="تواصل معي" data-en="Contact Me">تواصل معي</h2>
+                <p data-ar="أنا متاح للاستشارات والفرص المهنية الجديدة" data-en="Available for consultations and new career opportunities">أنا متاح للاستشارات والفرص المهنية الجديدة</p>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start;">
+                <div>
+                    <div class="contact-grid" style="grid-template-columns: 1fr;">
+                        <div class="contact-card fade-in">
+                            <div class="icon">📍</div>
+                            <h3 data-ar="العنوان" data-en="Location">العنوان</h3>
+                            <p data-ar="عين خالد، قطر" data-en="Ain Khalid, Qatar">عين خالد، قطر</p>
+                        </div>
+                        <div class="contact-card fade-in">
+                            <div class="icon">📞</div>
+                            <h3 data-ar="الهاتف" data-en="Phone">الهاتف</h3>
+                            <p dir="ltr">+974 7047 3324</p>
+                        </div>
+                        <div class="contact-card fade-in">
+                            <div class="icon">📧</div>
+                            <h3 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h3>
+                            <p>samirrabaoui.sr@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card fade-in" style="padding: 40px;">
+                    <h3 data-ar="أرسل رسالة" data-en="Send a Message" style="color: var(--accent); margin-bottom: 25px;">أرسل رسالة</h3>
+                    <form id="contactForm" onsubmit="sendEmail(event)" style="display: flex; flex-direction: column; gap: 20px;">
+                        <input type="text" id="name" placeholder="الاسم" data-ar-placeholder="الاسم" data-en-placeholder="Your Name" required style="background: rgba(100, 255, 218, 0.05); border: 1px solid rgba(100, 255, 218, 0.2); padding: 15px; border-radius: 10px; color: var(--light); font-family: inherit; font-size: 16px; transition: all 0.3s;">
+                        <input type="email" id="email" placeholder="البريد الإلكتروني" data-ar-placeholder="البريد الإلكتروني" data-en-placeholder="Your Email" required style="background: rgba(100, 255, 218, 0.05); border: 1px solid rgba(100, 255, 218, 0.2); padding: 15px; border-radius: 10px; color: var(--light); font-family: inherit; font-size: 16px;">
+                        <input type="text" id="subject" placeholder="الموضوع" data-ar-placeholder="الموضوع" data-en-placeholder="Subject" required style="background: rgba(100, 255, 218, 0.05); border: 1px solid rgba(100, 255, 218, 0.2); padding: 15px; border-radius: 10px; color: var(--light); font-family: inherit; font-size: 16px;">
+                        <textarea id="message" placeholder="الرسالة" data-ar-placeholder="الرسالة" data-en-placeholder="Your Message" rows="5" required style="background: rgba(100, 255, 218, 0.05); border: 1px solid rgba(100, 255, 218, 0.2); padding: 15px; border-radius: 10px; color: var(--light); font-family: inherit; font-size: 16px; resize: vertical;"></textarea>
+                        <button type="submit" style="background: var(--gradient-2); color: var(--primary); border: none; padding: 15px 30px; border-radius: 25px; font-size: 18px; font-weight: 700; cursor: pointer; transition: all 0.3s; font-family: inherit;">📨 <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span></button>
+                    </form>
+                    <div id="formMessage" style="display: none; margin-top: 20px; padding: 15px; border-radius: 10px; text-align: center; font-weight: 600;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/samir-rabaoui" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/97470473324" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:samirrabaoui.sr@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p data-ar="© 2026 سمير ربعاوي. جميع الحقوق محفوظة." data-en="© 2026 Samir Rabaoui. All rights reserved.">© 2026 سمير ربعاوي. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" style="position:fixed; bottom:30px; right:30px; background:var(--gradient-2); color:var(--primary); border:none; padding:15px 20px; border-radius:50%; cursor:pointer; font-size:20px; box-shadow:0 5px 20px rgba(100,255,218,0.3); display:none; z-index:999; transition:all 0.3s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+        ↑
+    </button>
+
+    <script>
+        let currentLang = 'ar';
+        
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Contact Form - Using FormSubmit service (no backend needed)
+        function sendEmail(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            const formMessage = document.getElementById('formMessage');
+            
+            // Using FormSubmit - Free service that sends emails
+            const formData = new FormData();
+            formData.append('name', name);
+            formData.append('email', email);
+            formData.append('subject', subject);
+            formData.append('message', message);
+            formData.append('_to', 'samirrabaoui.sr@gmail.com');
+            formData.append('_subject', 'New Message from Portfolio: ' + subject);
+            formData.append('_captcha', 'false');
+            
+            fetch('https://formsubmit.co/ajax/samirrabaoui.sr@gmail.com', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(Object.fromEntries(formData))
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    formMessage.style.display = 'block';
+                    formMessage.style.background = 'rgba(100, 255, 218, 0.2)';
+                    formMessage.style.color = '#64ffda';
+                    formMessage.textContent = currentLang === 'ar' ? 'تم إرسال رسالتك بنجاح! سأرد عليك قريباً.' : 'Your message sent successfully! I will reply soon.';
+                    document.getElementById('contactForm').reset();
+                    setTimeout(() => { formMessage.style.display = 'none'; }, 5000);
+                } else {
+                    throw new Error('Failed to send');
+                }
+            })
+            .catch(error => {
+                formMessage.style.display = 'block';
+                formMessage.style.background = 'rgba(255, 100, 100, 0.2)';
+                formMessage.style.color = '#ff6464';
+                formMessage.textContent = currentLang === 'ar' ? 'حدث خطأ. يرجى المحاولة مرة أخرى أو التواصل عبر البريد الإلكتروني.' : 'An error occurred. Please try again or contact via email.';
+                setTimeout(() => { formMessage.style.display = 'none'; }, 5000);
+            });
+        }
+        
+        // Update placeholder text on language toggle
+        const originalToggle = toggleLanguage;
+        toggleLanguage = function() {
+            originalToggle();
+            
+            const placeholders = document.querySelectorAll('[data-ar-placeholder][data-en-placeholder]');
+            placeholders.forEach(el => {
+                el.placeholder = el.getAttribute(`data-${currentLang}-placeholder`);
+            });
+        };
+        
+        function toggleLanguage() {
+            const body = document.body;
+            const langBtn = document.querySelector('.lang-btn');
+            
+            if (currentLang === 'ar') {
+                currentLang = 'en';
+                body.setAttribute('dir', 'ltr');
+                body.setAttribute('lang', 'en');
+                langBtn.textContent = 'العربية';
+            } else {
+                currentLang = 'ar';
+                body.setAttribute('dir', 'rtl');
+                body.setAttribute('lang', 'ar');
+                langBtn.textContent = 'English';
+            }
+            
+            document.querySelectorAll('[data-ar][data-en]').forEach(element => {
+                element.textContent = element.getAttribute(`data-${currentLang}`);
+            });
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Skill bar animation
+        const skillObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const fills = entry.target.querySelectorAll('.skill-fill');
+                    fills.forEach(fill => {
+                        const width = fill.style.width;
+                        fill.style.width = '0%';
+                        setTimeout(() => {
+                            fill.style.width = width;
+                        }, 100);
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.skill-group').forEach(el => skillObserver.observe(el));
+
+        // Smooth scrolling
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
